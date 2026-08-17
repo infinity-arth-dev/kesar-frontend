@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+body {
+  background-color: #FDFBF7;
+  color: #2D2A26;
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+}
+
+.font-serif {
+  font-family: Georgia, Cambria, "Times New Roman", Times, serif;
+}
+
+.font-logo {
+  font-family: 'Alex Brush', 'Great Vibes', 'Arizonia', 'Dancing Script', cursive;
+}
+
+.text-logo-orange {
+  color: #FF6000;
+}
+
+.text-logo-red {
+  color: #E52E2E;
+}
+
+/* Maa Kesar signature logo gradient text */
+.logo-text-gradient {
+  background: linear-gradient(100deg, #FFA000 0%, #FF6000 35%, #E52E2E 85%, #C62828 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.logo-text-gradient-alt {
+  background: linear-gradient(100deg, #FFB300 0%, #FF6D00 40%, #EA1B1B 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Global Print Styles: Remove Browser Headers (timestamp/date) & Footers (localhost URL) */
+@media print {
+  @page {
+    margin: 0 !important;
+    size: auto;
+  }
+  html, body {
+    margin: 0 !important;
+    padding: 8mm 12mm !important;
+    background-color: #ffffff !important;
+  }
+  .logo-text-gradient,
+  .logo-text-gradient-alt {
+    -webkit-text-fill-color: #5C1318 !important;
+    color: #5C1318 !important;
+    background: none !important;
+  }
+}
+
